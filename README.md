@@ -150,6 +150,7 @@ These collect public data and return it over one API, so you skip per-platform a
 - [Bright Data](https://brightdata.com/products/web-scraper/social-media-scrape) - Social media scraper APIs and ready datasets, built for bulk collection with delivery to S3, Snowflake or webhooks. From $1.50 per 1,000 records ([pricing](https://brightdata.com/pricing/web-scraper), checked 26 Nov 2026).
 - [Data365](https://data365.co/) - Social media data API (Instagram, TikTok, Facebook, X and more) that collects asynchronously: you request an update, then fetch the result. Monthly plans.
 - [EnsembleData](https://ensembledata.com/) - Real-time public data endpoints for TikTok, Instagram, YouTube, Snapchat, Threads and more, on plans with a daily unit allowance.
+- [FeedMCP](https://feedmcp.com/) - Unified public social media and ad library API across 21 platforms (YouTube, X, Instagram, TikTok, LinkedIn, Reddit, Meta/Google/TikTok/LinkedIn ad libraries, plus Xiaohongshu, Douyin and WeChat), 193 normalized endpoints. Pay per call from $0.0003 with failed calls free and $0.10 trial credit ([pricing](https://feedmcp.com/pricing/), checked 16 Dec 2026).
 - [Groundsocial](https://groundsocial.dev/?ref=awesome-social-media-data-apis) - REST API and hosted MCP server over 82 platforms (~590 endpoints), responses in each platform's own JSON shapes. Prepaid credits that don't expire, from $1.00 down to $0.40 per 1,000; 100 free credits without a card. Disclosure: mine.
 - [ScrapeCreators](https://scrapecreators.com/) - Public data from TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Reddit, Threads and the big ad libraries. Credit packs that never expire, no rate limits.
 - [SocialCrawl](https://www.socialcrawl.dev/) - Unified social data API, 95 platforms and 806 endpoints ([llms.txt](https://www.socialcrawl.dev/llms.txt), 29 Nov 2026), with cross-platform search, creator discovery and listening. Credit packs in GBP that never expire; 100 free credits.
@@ -202,6 +203,7 @@ Model Context Protocol servers that let Claude, ChatGPT, Cursor and other agents
 
 - [Apify MCP server](https://github.com/apify/apify-mcp-server) - Exposes Apify Actors (including the social scrapers) as MCP tools.
 - [Bright Data MCP](https://github.com/brightdata/brightdata-mcp) - Web and social scraping tools over MCP; 5,000 free requests a month (README, checked 30 Nov 2026).
+- [FeedMCP MCP](https://github.com/FeedMCP/social-media-mcp) - Hosted Streamable HTTP MCP server at `https://api.feedmcp.com/mcp` exposing 193 endpoints across 21 social platforms and 4 ad libraries through 4 compact tools (`find`, `describe`, `call`, `account`); OAuth 2.1 or API key, `find` and `describe` are free without a key ([docs](https://feedmcp.com/mcp/), checked 16 Dec 2026).
 - [Groundsocial MCP](https://groundsocial.dev/docs/mcp?ref=awesome-social-media-data-apis) - Hosted MCP at `https://api.groundsocial.dev/mcp` with one tool per endpoint across 82 platforms; filter with `?platforms=` to keep the tool list small. Disclosure: mine.
 - [MCP Reddit server](https://github.com/Hawstein/mcp-server-reddit) - Reads Reddit front page, subreddits and threads over MCP.
 
