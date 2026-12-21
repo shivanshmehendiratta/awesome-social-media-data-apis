@@ -201,6 +201,7 @@ Python unless noted. Check each project's issues before you depend on it: scrape
 Model Context Protocol servers that let Claude, ChatGPT, Cursor and other agents fetch social data as tools.
 
 - [Apify MCP server](https://github.com/apify/apify-mcp-server) - Exposes Apify Actors (including the social scrapers) as MCP tools.
+- [B2B Influencers MCP](https://b2binfluencer.marketing/for-agents/) - Search public creator profiles by topic and check sponsor mentions across posts, newsletters and podcasts. Free, read-only, no key (linked provider guide, checked 21 Dec 2026). Disclosure: contributed by the project team.
 - [Bright Data MCP](https://github.com/brightdata/brightdata-mcp) - Web and social scraping tools over MCP; 5,000 free requests a month (README, checked 30 Nov 2026).
 - [Groundsocial MCP](https://groundsocial.dev/docs/mcp?ref=awesome-social-media-data-apis) - Hosted MCP at `https://api.groundsocial.dev/mcp` with one tool per endpoint across 82 platforms; filter with `?platforms=` to keep the tool list small. Disclosure: mine.
 - [MCP Reddit server](https://github.com/Hawstein/mcp-server-reddit) - Reads Reddit front page, subreddits and threads over MCP.
