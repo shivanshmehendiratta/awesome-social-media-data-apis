@@ -152,6 +152,7 @@ These collect public data and return it over one API, so you skip per-platform a
 - [EnsembleData](https://ensembledata.com/) - Real-time public data endpoints for TikTok, Instagram, YouTube, Snapchat, Threads and more, on plans with a daily unit allowance.
 - [Groundsocial](https://groundsocial.dev/?ref=awesome-social-media-data-apis) - REST API and hosted MCP server over 82 platforms (~590 endpoints), responses in each platform's own JSON shapes. Prepaid credits that don't expire, from $1.00 down to $0.40 per 1,000; 100 free credits without a card. Disclosure: mine.
 - [ScrapeCreators](https://scrapecreators.com/) - Public data from TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Reddit, Threads and the big ad libraries. Credit packs that never expire, no rate limits.
+- [ScraperSocial](https://scrapersocial.com/) - REST API and hosted MCP server for public data from TikTok, Instagram, LinkedIn, X, Facebook, Threads, Reddit and more, with one JSON envelope for every platform. Charged per item returned: $5 a month for 1,000 credits, 25 free credits without a card ([pricing](https://scrapersocial.com/pricing/), checked 25 Dec 2026).
 - [SocialCrawl](https://www.socialcrawl.dev/) - Unified social data API, 95 platforms and 806 endpoints ([llms.txt](https://www.socialcrawl.dev/llms.txt), 29 Nov 2026), with cross-platform search, creator discovery and listening. Credit packs in GBP that never expire; 100 free credits.
 
 ### Single-platform specialists
