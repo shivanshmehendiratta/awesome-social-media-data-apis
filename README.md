@@ -159,7 +159,8 @@ These collect public data and return it over one API, so you skip per-platform a
 - [RedditAPIs](https://www.redditapis.com/) - Reddit reads and writes (posts, comments, votes, DMs) through hosted accounts, plus keyword monitors.
 - [SocialData](https://socialdata.tools/) - X (Twitter) data API: tweets, users, search and followers, priced per item.
 - [TikAPI](https://tikapi.io/) - Unofficial TikTok API: profiles, videos, comments, hashtags and music, with optional logged-in account actions.
-- [TwitterAPI.io](https://twitterapi.io/) - X (Twitter) read API priced per 1,000 tweets or profiles, plus a webhook for new tweets.
+- [TwitterAPI.io](https://twitterapi.io/) - Discontinued on 19 December 2026 ([provider notice](https://twitterapi.io/), checked 25 Dec 2026 UTC).
+- [XFeedAPI](https://xfeedapi.com/docs/twitterapi-io-migration) - Read public X posts, timelines and search results using prepaid credits per returned item, with request minimums and half-price cache hits ([pricing](https://xfeedapi.com/pricing), checked 25 Dec 2026 UTC). Submitted by the provider.
 
 ### Search engine results
 
