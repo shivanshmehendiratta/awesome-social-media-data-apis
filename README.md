@@ -81,6 +81,7 @@ Social data access changed a lot in the last three years. X moved to paid, pay-p
 
 - [Reddit Data API](https://support.reddithelp.com/hc/en-us/articles/16160319875092-Reddit-Data-API-Wiki) - OAuth API with a free tier of 100 queries a minute for non-commercial use; commercial use needs an agreement. Reddit stopped taking new Data API access requests on 31 October 2026 and plans to end public access in March 2027 ([TechCrunch, 30 Sep 2026](https://techcrunch.com/2026/09/30/reddit-is-killing-rss-feeds-ending-public-api-access-because-of-ai-bots/); [PPC Land](https://ppc.land/reddit-to-halt-public-data-api-access-in-march-2027-as-14-000-apps-register/)).
 - [API documentation](https://www.reddit.com/dev/api) - The endpoint reference.
+- [UpvotePulse](https://upvotepulse.com/) - Independent read-only public Reddit data API (posts, search, nested comments, author snapshots, private Atom 1.0, signed webhooks, and hosted MCP). Recurring Free Developer tier and non-expiring PAYG credits; unaffiliated with Reddit, Inc.
 
 ### Snapchat
 
