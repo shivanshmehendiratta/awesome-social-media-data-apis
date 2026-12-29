@@ -173,6 +173,7 @@ These collect public data and return it over one API, so you skip per-platform a
 ### Publishing and scheduling
 
 - [Ayrshare](https://www.ayrshare.com/) - One API to post, schedule and read analytics across X, Instagram, Facebook, LinkedIn, TikTok, YouTube, Pinterest, Reddit, Threads, Bluesky and others.
+- [Zumpo](https://docs.zumpo.io/reference/getAnalytics) - Reads post metrics from connected accounts and omits unavailable fields. [Pricing](https://zumpo.io/pricing) is per connected account after two free accounts, with separate X publishing charges (checked 2026-12-29, submitted by the founder).
 
 ---
 
